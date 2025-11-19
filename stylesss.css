@@ -1,0 +1,137 @@
+body {
+    background-color: grey;
+}
+.title {
+    color: black;
+    background: linear-gradient(to right, white, beige, gold);
+    border: 5px solid black;
+    border-radius: 10px;
+}
+    h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+     margin-bottom: 4px;
+     margin-left: 5px;
+    }
+p {
+    color: orangered;
+    margin-top: 0;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+.texto {
+      position: fixed;       /* o absolute si no querés que se mantenga al hacer scroll */
+      top: 15px;                /* arriba */
+      right: 15px;              /* derecha */
+      padding: 10px;         /* espacio interno */
+      background-color: #f0f0f0; /* fondo opcional para que se vea mejor */
+      font-weight: bold;
+    }
+ .buscador {
+  background-color: white;
+  padding: 20px;
+  border: 5px solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 5px 0;
+}
+form {
+  display: flex;
+  gap: 10px;
+}
+input[type="text"] {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+input[type="text"]:focus {
+  border-color: #0078D7;
+  outline: none;
+}
+button {
+  padding: 10px 15px;
+  background-color: #0078D7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #005fa3;
+}
+img {
+    margin-top: 10px;
+    border: 5px solid grey;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.galeria figure:hover {
+  box-shadow: 0 0.5px 1px rgba(0,0,0,0.3);
+   transform: scale(1.02);
+   transition: 0.3s;
+}
+.galeria { 
+  display: grid; 
+  grid-template-columns: repeat(6, 1fr); /* 3 columnas iguales / gap: 1px; / Espacio entre figuras */ 
+  margin-top: 10px; 
+  padding: 10px; 
+  background-color: white;
+  border: 5px solid black;
+  border-radius: 10px;
+  box-shadow: 0 0.5px 1px rgba(0,0,0,0.3);
+}
+
+.galeria figure {
+  text-align: center;
+  background-color: white;
+  width: 150px;
+  border: 2px solid grey;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 0.5px 1px rgba(0,0,0,0.3);
+}
+
+.galeria img {
+  border-radius: 20px;
+  margin-bottom: 8px;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #222;
+  padding:1px;
+  color:white;
+}
+
+footer p {
+  margin: 0;
+}
+.conten {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #222;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
